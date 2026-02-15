@@ -1,0 +1,12 @@
+# 用记事本或VSCode创建文件
+cat > requirements.txt << 'EOF'
+requests==2.31.0
+pandas==2.0.3
+matplotlib==3.7.2
+seaborn==0.12.2
+python-dateutil==2.8.2
+tqdm==4.65.0
+EOF
+
+# 安装依赖
+pip install -r requirements.txt

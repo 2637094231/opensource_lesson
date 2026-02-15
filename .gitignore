@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 结果文件
+results/
+results_analyze/
+
+# IDE
+.idea/
+.vscode/
+*.png
+!README.md  # 但保留README中的图片引用
